@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diabetes Controlada Começa no Prato | 200 Receitas Práticas</title>
+    <meta name="description" content="Descubra como controlar o diabetes saboreando refeições deliciosas, fáceis e baratas com nosso guia de 200 receitas práticas.">
+    <!-- Google Fonts: Outfit (Títulos) e Inter (Texto) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Tarja de Urgência / Escassez -->
+    <div class="urgency-bar" id="urgencyBar">
+        <p>⚡ OFERTA DE LANÇAMENTO: R$ 77 de desconto + 3 Bônus Gratuitos expiram em <span id="timer">15:00</span></p>
+    </div>
+
+    <!-- Barra de Progresso de Leitura -->
+    <div class="progress-container">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <!-- Header / Menu Minimalista -->
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo">
+                <span class="logo-icon">🥗</span>
+                <span class="logo-text">VidaSaudável</span>
+            </div>
+            
+            <div class="header-actions">
+                <!-- Toggle Dark/Light Mode -->
+                <button class="theme-toggle" id="themeToggle" aria-label="Alternar tema">
+                    <span class="sun-icon">☀️</span>
+                    <span class="moon-icon">🌙</span>
+                </button>
+                <a href="#oferta" class="btn btn-sm btn-outline">Garantir Meu Guia</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- SEÇÃO 1: Dobra Principal (Hero Section) -->
+        <section class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="badge">Aprovado por Nutricionistas</span>
+                    <h1 class="hero-title">
+                        Diabetes controlada começa no prato. Descubra como voltar a <span>sentir prazer em comer</span> sem medo.
+                    </h1>
+                    <p class="hero-subtitle">
+                        Um guia alimentar completo com 200 receitas práticas, testadas e aprovadas, feitas com ingredientes fáceis e baratos que você já tem em casa para transformar a sua rotina.
+                    </p>
+                    
+                    <ul class="hero-bullets">
+                        <li>
+                            <span class="bullet-icon">✓</span>
+                            <span>Ingredientes simples e acessíveis</span>
+                        </li>
+                        <li>
+                            <span class="bullet-icon">✓</span>
+                            <span>Preparo rápido em até 25 minutos</span>
+                        </li>
+                        <li>
+                            <span class="bullet-icon">✓</span>
+                            <span>Baixo índice glicêmico com sabor de verdade</span>
+                        </li>
+                    </ul>
+
+                    <div class="hero-cta-wrapper">
+                        <a href="#oferta" class="btn btn-primary btn-lg pulse-animation">
+                            Quero Voltar a Comer com Prazer
+                        </a>
+                        <p class="cta-microcopy">🔒 Acesso digital imediato • Compra 100% segura</p>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="mockup-container">
+                        <div class="mockup-3d">
+                            <img src="capa_ebook.png" alt="Capa do Ebook 200 Receitas para Controlar o Diabetes" class="mockup-image">
+                            <div class="mockup-shadow"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 2: Seção de Dor e Empatia (Agitação do Problema) -->
+        <section class="pain-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag">Entendemos Você</span>
+                    <h2>Você sente que a hora da refeição virou um momento de medo e ansiedade?</h2>
+                    <p class="section-desc">Viver controlando a glicose não precisa significar comer comida sem graça todos os dias.</p>
+                </div>
+
+                <div class="pain-grid">
+                    <!-- Card 1 -->
+                    <div class="pain-card">
+                        <div class="pain-icon-wrapper">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="pain-icon">
+                                <path fill-rule="evenodd" d="M12 2.25c-5.385 0-9.75 4.365-9.75 9.75s4.365 9.75 9.75 9.75 9.75-4.365 9.75-9.75S17.385 2.25 12 2.25zM12.75 6a.75.75 0 00-1.5 0v6c0 .414.336.75.75.75h4.5a.75.75 0 000-1.5h-3.75V6z" clip-rule="evenodd" />
+                            </svg>
+                        </div>
+                        <h3>O Medo Frequente</h3>
+                        <p>Você olha para o prato e a primeira coisa que vem à mente é: <em>"Será que isso vai disparar a minha glicose?"</em>. A incerteza tira todo o sabor e a paz da sua refeição.</p>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="pain-card">
+                        <div class="pain-icon-wrapper">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="pain-icon">
+                                <path fill-rule="evenodd" d="M12 2.25c-5.385 0-9.75 4.365-9.75 9.75s4.365 9.75 9.75 9.75 9.75-4.365 9.75-9.75S17.385 2.25 12 2.25zm-2.625 6c-.54 0-.828.419-.936.634a1.96 1.96 0 00-.189.866c0 .298.059.605.189.866.108.215.395.634.936.634.54 0 .828-.419.936-.634.13-.26.189-.568.189-.866 0-.298-.059-.605-.189-.866-.108-.215-.395-.634-.936-.634zm5.25 0c-.54 0-.828.419-.936.634a1.96 1.96 0 00-.189.866c0 .298.059.605.189.866.108.215.395.634.936.634.54 0 .828-.419.936-.634.13-.26.189-.568.189-.866 0-.298-.059-.605-.189-.866-.108-.215-.395-.634-.936-.634zm-7.05 7.152a.75.75 0 011.026-.232A4.486 4.486 0 0012 16.5c1.782 0 3.376-.84 4.41-2.18a.75.75 0 111.18.926A5.986 5.986 0 0112 18a5.986 5.986 0 01-5.39-3.254.75.75 0 01.232-1.026z" clip-rule="evenodd" />
+                            </svg>
+                        </div>
+                        <h3>Monotonia Alimentar</h3>
+                        <p>Cansou de comer peito de frango seco e salada folhosa sem graça todos os dias? Comer deve ser um prazer, e você não precisa viver em uma restrição eterna para ter saúde.</p>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="pain-card">
+                        <div class="pain-icon-wrapper">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="pain-icon">
+                                <path d="M12 7.5a2.25 2.25 0 100 4.5 2.25 2.25 0 000-4.5z" />
+                                <path fill-rule="evenodd" d="M1.5 4.875C1.5 3.839 2.34 3 3.375 3h17.25c1.035 0 1.875.84 1.875 1.875v14.25c0 1.036-.84 1.875-1.875 1.875H3.375A1.875 1.875 0 011.5 19.125V4.875zM11.25 12a3 3 0 116 0 3 3 0 01-6 0zM4.125 7.5h1.5a.375.375 0 01.375.375v1.5a.375.375 0 01-.375.375h-1.5a.375.375 0 01-.375-.375v-1.5a.375.375 0 01.375-.375zm13-3a.75.75 0 000 1.5h2.5a.75.75 0 000-1.5h-2.5z" clip-rule="evenodd" />
+                            </svg>
+                        </div>
+                        <h3>Ingredientes Caros</h3>
+                        <p>Muitos livros de receitas exigem farinhas importadas, adoçantes caríssimos e ingredientes difíceis de achar. Nós focamos em comida real, acessível e barata que cabe no seu bolso.</p>
+                    </div>
+                </div>
+
+                <div class="pain-conclusion text-center">
+                    <p class="lead">Nós entendemos a sua frustração. E a verdade é que <strong>você não precisa escolher entre comer bem e ter saúde</strong>. Existe um caminho mais fácil, saboroso e barato.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO INTERATIVA DE CRO: Simulador de Curva Glicêmica -->
+        <section class="glycemic-simulator-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag highlight">Simulador de Glicemia</span>
+                    <h2>Escolha Inteligente vs. Escolha Tradicional</h2>
+                    <p class="section-desc">Entenda o que acontece no seu sangue com uma refeição comum comparada a uma refeição do nosso guia.</p>
+                </div>
+
+                <div class="simulator-card">
+                    <div class="simulator-controls">
+                        <button class="sim-btn active" id="btnTradicional" onclick="simulate('tradicional')">🍳 Café da Manhã Comum</button>
+                        <button class="sim-btn" id="btnGuia" onclick="simulate('guia')">🥗 Café da Manhã do Nosso Guia</button>
+                    </div>
+
+                    <div class="simulator-display">
+                        <div class="chart-container">
+                            <svg class="chart-svg" viewBox="0 0 500 200">
+                                <!-- Linha Guia Ideal Glicemia -->
+                                <line x1="0" y1="120" x2="500" y2="120" stroke="rgba(42, 92, 67, 0.2)" stroke-dasharray="5,5" stroke-width="2"/>
+                                <text x="10" y="110" font-family="'Outfit', sans-serif" font-size="11" fill="var(--primary)" font-weight="600">Limite de Segurança</text>
+                                
+                                <!-- Curva Glicêmica SVG Animada -->
+                                <path id="glycemicCurve" d="M 0 160 Q 125 160 250 160 T 500 160" fill="none" stroke="#E06B43" stroke-width="6" stroke-linecap="round"/>
+                            </svg>
+                            <div class="chart-indicators">
+                                <span class="time-label">0h (Refeição)</span>
+                                <span class="time-label">1h</span>
+                                <span class="time-label">2h</span>
+                                <span class="time-label">3h</span>
+                                <span class="time-label">4h</span>
+                            </div>
+                        </div>
+
+                        <div class="simulator-info" id="simulatorInfo">
+                            <h3 class="info-title text-danger">Pico Glicêmico Alarmante!</h3>
+                            <p class="info-desc">Composto por: Pão francês refinado, geleia açucarada e café com açúcar refinado.</p>
+                            <ul class="info-effects">
+                                <li>❌ Sobrecarga rápida no pâncreas.</li>
+                                <li>❌ Sensação de cansaço extremo e sono 1 hora após comer.</li>
+                                <li>❌ Fome repentina e desejo por mais doces logo em seguida.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 3: A Solução (Apresentação do Produto) -->
+        <section class="solution-section">
+            <div class="container solution-container">
+                <div class="solution-visual">
+                    <div class="mockup-layered">
+                        <img src="capa_ebook.png" alt="200 Receitas para Controlar o Diabetes" class="main-mockup">
+                        <div class="overlay-badge">🍳 200 Receitas</div>
+                    </div>
+                </div>
+
+                <div class="solution-content">
+                    <span class="section-tag accent">A Solução Completa</span>
+                    <h2>Chegou o Guia Digital 200 Receitas para Controlar o Diabetes</h2>
+                    <p>
+                        Criamos este e-book para provar de uma vez por todas que a comida para diabéticos pode — e deve — ser deliciosa. Reunimos as melhores preparações testadas, focadas em manter o índice glicêmico sob controle sem que você precise passar horas na cozinha ou gastar uma fortuna no supermercado.
+                    </p>
+                    <p>
+                        É o fim das refeições sem cor e sem graça. Agora, você e sua família podem desfrutar da mesma refeição deliciosa na mesa, com a total certeza e segurança de que está cuidando da sua saúde.
+                    </p>
+                    
+                    <a href="#oferta" class="btn btn-secondary btn-md">
+                        Descobrir as Receitas Hoje
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 3.5: Prova Social / Depoimentos (Pessoas Reais, Resultados Reais) -->
+        <section class="testimonials-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag accent">Histórias de Sucesso</span>
+                    <h2>Pessoas Reais, Resultados Reais</h2>
+                    <p class="section-desc">Descubra como o nosso guia alimentar mudou a rotina, a saúde e devolveu o prazer de comer para centenas de pessoas.</p>
+                </div>
+
+                <div class="testimonials-container">
+                    <div class="testimonials-visual">
+                        <img src="depoimentos_clientes.png" alt="Depoimentos de clientes satisfeitos" class="testimonials-image">
+                    </div>
+                    
+                    <div class="testimonials-quotes">
+                        <!-- Depoimento 1 -->
+                        <div class="quote-card">
+                            <div class="quote-stars">⭐⭐⭐⭐⭐</div>
+                            <p class="quote-text">"Sempre tive medo de comer carboidratos e a minha rotina era super sem graça. Com o guia, aprendi receitas deliciosas de lanches rápidos que não alteram a minha glicemia."</p>
+                            <span class="quote-author"><strong>Mariana, 30 anos</strong> • Pré-diabética</span>
+                        </div>
+
+                        <!-- Depoimento 2 -->
+                        <div class="quote-card">
+                            <div class="quote-stars">⭐⭐⭐⭐⭐</div>
+                            <p class="quote-text">"Facilitou demais a minha vida. Eu uso o tablet na cozinha e faço os almoços em menos de 25 minutos. Finalmente consegui manter a glicose sob controle."</p>
+                            <span class="quote-author"><strong>Roberto, 50 anos</strong> • Diabetes Tipo 2</span>
+                        </div>
+
+                        <!-- Depoimento 3 -->
+                        <div class="quote-card">
+                            <div class="quote-stars">⭐⭐⭐⭐⭐</div>
+                            <p class="quote-text">"Cozinhar com ingredientes baratos e fáceis era tudo o que eu precisava. O livro me devolveu a liberdade de comer coisas gostosas com a minha família."</p>
+                            <span class="quote-author"><strong>Dona Neuza, 65 anos</strong> • Controla com dieta</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 4: Pilares do Método / Benefícios -->
+        <section class="pillars-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag">Nosso Método</span>
+                    <h2>Os 4 Pilares do Nosso Guia Alimentar</h2>
+                    <p class="section-desc">Como conseguimos unir saúde e sabor na mesma mesa.</p>
+                </div>
+
+                <div class="pillars-grid">
+                    <!-- Pilar 1 -->
+                    <div class="pillar-card">
+                        <div class="pillar-number">01</div>
+                        <h3>Sabor de Verdade</h3>
+                        <p>Esqueça a comida sem sal ou sem graça. Usamos temperos naturais e combinações inteligentes para ressaltar o sabor real dos alimentos de forma incrível.</p>
+                    </div>
+
+                    <!-- Pilar 2 -->
+                    <div class="pillar-card">
+                        <div class="pillar-number">02</div>
+                        <h3>Economia Garantida</h3>
+                        <p>Todas as receitas foram desenvolvidas com ingredientes simples que você compra na feira ou no supermercado do bairro. Sem frescuras ou ingredientes caros.</p>
+                    </div>
+
+                    <!-- Pilar 3 -->
+                    <div class="pillar-card">
+                        <div class="pillar-number">03</div>
+                        <h3>Praticidade e Rapidez</h3>
+                        <p>Chega de passar horas cozinhando. Nossas receitas são rápidas, explicadas passo a passo de forma simples, perfeitas para a correria do dia a dia.</p>
+                    </div>
+
+                    <!-- Pilar 4 -->
+                    <div class="pillar-card">
+                        <div class="pillar-number">04</div>
+                        <h3>Estabilidade Glicêmica</h3>
+                        <p>Cada prato foi planejado por especialistas para evitar picos de insulina e açúcar no sangue, garantindo mais energia e disposição para o seu dia.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO INTERATIVA DE CRO: Quiz de Perfil Alimentar -->
+        <section class="diet-quiz-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag accent">Quiz Personalizado</span>
+                    <h2>Descubra seu Perfil de Receita Ideal</h2>
+                    <p class="section-desc">Responda a 3 perguntas rápidas para descobrirmos onde está o seu maior desafio e te dar a recomendação perfeita.</p>
+                </div>
+
+                <div class="quiz-box" id="quizBox">
+                    <!-- Pergunta 1 -->
+                    <div class="quiz-step active" id="step1">
+                        <span class="quiz-progress">Passo 1 de 3</span>
+                        <h3>Qual refeição é mais difícil de controlar no seu dia a dia?</h3>
+                        <div class="quiz-options">
+                            <button class="quiz-opt" onclick="nextQuestion(1, 'Café da Manhã / Lanche')">🍳 Café da Manhã ou Lanches Rápidos</button>
+                            <button class="quiz-opt" onclick="nextQuestion(1, 'Almoço / Jantar')">🍲 Almoço Completo ou Jantar</button>
+                            <button class="quiz-opt" onclick="nextQuestion(1, 'Doces / Sobremesas')">🍰 Sobremesas Fit e Doces Zero Açúcar</button>
+                        </div>
+                    </div>
+
+                    <!-- Pergunta 2 -->
+                    <div class="quiz-step" id="step2">
+                        <span class="quiz-progress">Passo 2 de 3</span>
+                        <h3>Qual a sua maior frustração ao cozinhar de forma saudável?</h3>
+                        <div class="quiz-options">
+                            <button class="quiz-opt" onclick="nextQuestion(2, 'Monotonia')">🥗 A comida fica sempre igual e sem graça</button>
+                            <button class="quiz-opt" onclick="nextQuestion(2, 'Preço')">💸 Ingredientes caros ou difíceis de encontrar</button>
+                            <button class="quiz-opt" onclick="nextQuestion(2, 'Tempo')">⏱️ Falta de tempo e preparações complexas</button>
+                        </div>
+                    </div>
+
+                    <!-- Pergunta 3 -->
+                    <div class="quiz-step" id="step3">
+                        <span class="quiz-progress">Passo 3 de 3</span>
+                        <h3>Para quem você costuma preparar as refeições?</h3>
+                        <div class="quiz-options">
+                            <button class="quiz-opt" onclick="finishQuiz('Para mim mesmo')">🙋‍♂️ Para mim mesmo</button>
+                            <button class="quiz-opt" onclick="finishQuiz('Para um familiar')">❤️ Para um familiar ou ente querido</button>
+                        </div>
+                    </div>
+
+                    <!-- Resultado do Quiz -->
+                    <div class="quiz-result" id="quizResult">
+                        <span class="quiz-success-icon">🎉</span>
+                        <h3>Temos o seu perfil estruturado!</h3>
+                        <p class="result-profile-text" id="resultProfileText"></p>
+                        <p class="result-offer-text">Baseado no seu perfil, o nosso <strong>Guia 200 Receitas para Controlar o Diabetes</strong> é 100% indicado para você resolver esse obstáculo com facilidade.</p>
+                        <a href="#oferta" class="btn btn-primary btn-md">Garantir Meu Guia com Desconto</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 5: O que o cliente vai encontrar (O Miolo / Showcase) -->
+        <section class="content-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag">Por dentro do Guia</span>
+                    <h2>Variedade do Café da Manhã ao Jantar</h2>
+                    <p class="section-desc">Veja como as 200 receitas estão organizadas para facilitar sua vida.</p>
+                </div>
+
+                <div class="content-showcase-container">
+                    <div class="showcase-visual">
+                        <img src="mosaico_texturas_receitas.png" alt="Exemplos das receitas deliciosas por categoria" class="showcase-image">
+                    </div>
+                    <div class="categories-list">
+                        <!-- Categoria 1 -->
+                        <div class="category-item">
+                            <div class="category-icon">🍳</div>
+                            <div class="category-info">
+                                <h3>Cafés da Manhã & Lanches</h3>
+                                <p>Opções rápidas e saborosas para começar o dia cheio de energia, garantindo saciedade sem picos de glicose.</p>
+                            </div>
+                        </div>
+
+                        <!-- Categoria 2 -->
+                        <div class="category-item">
+                            <div class="category-icon">🍲</div>
+                            <div class="category-info">
+                                <h3>Almoços & Jantares Completos</h3>
+                                <p>Massas adaptadas, carnes suculentas, tortas e ensopados deliciosos que toda a família vai adorar comer junto.</p>
+                            </div>
+                        </div>
+
+                        <!-- Categoria 3 -->
+                        <div class="category-item">
+                            <div class="category-icon">🥗</div>
+                            <div class="category-info">
+                                <h3>Acompanhamentos Especiais</h3>
+                                <p>Molhos funcionais, purês de baixo índice glicêmico e saladas montadas que transformam qualquer prato simples.</p>
+                            </div>
+                        </div>
+
+                        <!-- Categoria 4 -->
+                        <div class="category-item">
+                            <div class="category-icon">🍰</div>
+                            <div class="category-info">
+                                <h3>Doces e Sobremesas Fit</h3>
+                                <p>Bolos molhadinhos, mousses de chocolate belga zero açúcar, e receitas doces que matam a vontade sem alterar a glicemia.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 6: Bônus Exclusivos -->
+        <section class="bonus-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag highlight">Bônus Exclusivos</span>
+                    <h2>Adquirindo hoje, você ganha 3 Bônus Especiais Gratuitos</h2>
+                    <p class="section-desc">Materiais de apoio criados para acelerar seus resultados e organizar sua alimentação.</p>
+                </div>
+
+                <div class="bonus-grid">
+                    <!-- Bônus 1 -->
+                    <div class="bonus-card">
+                        <div class="bonus-header">BÔNUS 1</div>
+                        <div class="bonus-body">
+                            <h3>Guia de Chás & Sucos Funcionais</h3>
+                            <p>Bebidas deliciosas e refrescantes testadas que auxiliam no controle do açúcar pós-refeições.</p>
+                            <div class="bonus-price">De <del>R$ 37</del> por <span>R$ 0,00</span></div>
+                        </div>
+                    </div>
+
+                    <!-- Bônus 2 -->
+                    <div class="bonus-card">
+                        <div class="bonus-header">BÔNUS 2</div>
+                        <div class="bonus-body">
+                            <h3>Lista de Compras Inteligente</h3>
+                            <p>Saiba exatamente o que levar para casa no supermercado para cozinhar de forma saudável e econômica.</p>
+                            <div class="bonus-price">De <del>R$ 24</del> por <span>R$ 0,00</span></div>
+                        </div>
+                    </div>
+
+                    <!-- Bônus 3 -->
+                    <div class="bonus-card">
+                        <div class="bonus-header">BÔNUS 3</div>
+                        <div class="bonus-body">
+                            <h3>Planner Semanal Imprimível</h3>
+                            <p>Um organizador prático para montar seu cardápio semanal e evitar a monotonia ou as compras por impulso.</p>
+                            <div class="bonus-price">De <del>R$ 19</del> por <span>R$ 0,00</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 7: Chamada para Ação (CTA / Box de Oferta) -->
+        <section id="oferta" class="pricing-section">
+            <div class="container">
+                <div class="pricing-box">
+                    <div class="pricing-badge">OFERTA DE LANÇAMENTO</div>
+                    <h2>Chegou a hora de resgatar o prazer de comer bem!</h2>
+                    <p class="pricing-intro">Tenha acesso imediato ao guia principal com 200 receitas mais todos os 3 bônus exclusivos.</p>
+
+                    <div class="price-container">
+                        <div class="price-old">De R$ 97,00 por apenas</div>
+                        <div class="price-installments"><span>R$ 19,90</span> à vista</div>
+                        <div class="price-cash">no PIX ou em até 2x de R$ 10,38 no cartão</div>
+                    </div>
+
+                    <a href="https://pay.hotmart.com/exemplo" class="btn btn-primary btn-lg pulse-animation" target="_blank">
+                        Quero Controlar Minha Diabetes Comendo Bem
+                    </a>
+
+                    <div class="payment-methods">
+                        <img src="https://img.icons8.com/color/48/visa.png" alt="Visa">
+                        <img src="https://img.icons8.com/color/48/mastercard.png" alt="Mastercard">
+                        <img src="https://img.icons8.com/color/48/elo.png" alt="Elo">
+                        <img src="https://img.icons8.com/color/48/pix.png" alt="PIX">
+                        <p class="security-text">🔒 Pagamento processado em ambiente 100% criptografado e seguro.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 8: Seção de Garantia Blindada -->
+        <section class="guarantee-section">
+            <div class="container guarantee-container">
+                <div class="guarantee-badge-wrapper">
+                    <!-- Selo de Garantia SVG -->
+                    <svg class="guarantee-seal" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="120" height="120">
+                        <polygon points="50,9 63,22 81,18 81,36 94,49 81,62 81,80 63,76 50,89 37,76 19,80 19,62 6,49 19,36 19,18 37,22" fill="#E06B43" />
+                        <circle cx="50" cy="50" r="32" fill="#2A5C43" />
+                        <text x="50" y="46" font-family="'Outfit', sans-serif" font-size="16" font-weight="bold" fill="#FAF9F6" text-anchor="middle">7</text>
+                        <text x="50" y="58" font-family="'Outfit', sans-serif" font-size="10" font-weight="bold" fill="#FAF9F6" text-anchor="middle">DIAS</text>
+                        <text x="50" y="68" font-family="'Outfit', sans-serif" font-size="8" fill="#FAF9F6" text-anchor="middle">GARANTIA</text>
+                    </svg>
+                </div>
+                <div class="guarantee-text">
+                    <h2>Sem riscos: Garantia Incondicional de 7 Dias</h2>
+                    <p>
+                        Temos tanta certeza da qualidade e do sabor das nossas receitas que te damos 7 dias inteiros para testar. Baixe o guia, prepare as receitas e saboreie os pratos. Se por qualquer motivo você achar que o guia não é para você, basta nos enviar um e-mail e devolveremos 100% do seu dinheiro. Sem burocracia, sem letras miúdas.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 9: FAQ (Perguntas Frequentes) -->
+        <section class="faq-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag">Dúvidas Frequentes</span>
+                    <h2>Perguntas Frequentes</h2>
+                    <p class="section-desc">Tem alguma dúvida? Encontre a resposta rápida aqui abaixo.</p>
+                </div>
+
+                <div class="faq-accordion">
+                    <!-- FAQ 1 -->
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Como vou receber o guia e os bônus?</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>O acesso é 100% digital. Assim que seu pagamento for confirmado, você receberá um e-mail automático com as instruções e o link para baixar o guia em PDF. Você poderá ler imediatamente no seu celular, tablet ou computador, ou até mesmo imprimir se preferir.</p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 2 -->
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Eu não sei cozinhar. Consigo fazer as receitas?</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Com certeza. Todas as receitas foram escritas com um passo a passo extremamente simples, direto e detalhado. Mesmo que você seja um iniciante total na cozinha, conseguirá preparar todos os pratos com muita facilidade.</p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 3 -->
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Os ingredientes são caros ou difíceis de encontrar?</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Absolutamente não! Esse é o maior diferencial do nosso guia. Nós eliminamos farinhas importadas caras ou adoçantes industriais caríssimos. Todas as receitas usam ingredientes do dia a dia, fáceis de encontrar em qualquer feira ou supermercado comum.</p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 4 -->
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>O guia serve para Diabetes Tipo 1 e Tipo 2?</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Sim. Todas as receitas foram desenvolvidas com foco em baixo índice glicêmico e controle inteligente de carboidratos complexos, sendo perfeitamente adequadas para portadores de diabetes tipo 1, tipo 2, pré-diabéticos e também familiares que cozinham para eles.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 10: Suporte WhatsApp (CRO Fim de Página) -->
+        <section class="whatsapp-support-section">
+            <div class="container text-center">
+                <div class="whatsapp-support-box">
+                    <span class="whatsapp-support-icon">💬</span>
+                    <h2>Ainda tem dúvidas? Fale conosco!</h2>
+                    <p>Tem alguma pergunta sobre as receitas ou o acesso? Nosso suporte está pronto para te ajudar a qualquer momento.</p>
+                    <a href="https://wa.me/5599985119541?text=Ol%C3%A1%2C%20tenho%20uma%20d%C3%BAvida%20sobre%20o%20Guia%20de%20Receitas%20para%20Diab%C3%A9ticos." class="btn btn-whatsapp pulse-animation" target="_blank">
+                        <!-- Ícone do WhatsApp SVG -->
+                        <svg class="whatsapp-btn-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" width="20" height="20" fill="currentColor">
+                            <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/>
+                        </svg>
+                        Suporte
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Botão Flutuante do WhatsApp -->
+    <a href="https://wa.me/5599985119541?text=Ol%C3%A1%2C%20tenho%20uma%20d%C3%BAvida%20sobre%20o%20Guia%20de%20Receitas%20para%20Diab%C3%A9ticos." class="whatsapp-float" target="_blank" aria-label="Fale conosco pelo WhatsApp">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" fill="currentColor" width="30" height="30">
+            <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/>
+        </svg>
+    </a>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container text-center">
+            <p>&copy; 2026 VidaSaudável. Todos os direitos reservados.</p>
+            <p class="footer-disclaimer">Aviso Legal: As informações contidas neste guia não substituem o aconselhamento médico ou nutricional profissional. Sempre consulte o seu médico antes de fazer alterações drásticas na sua dieta.</p>
+        </div>
+    </footer>
+
+    <!-- Pop-up de Prova Social Dinâmica (Compras Recentes) -->
+    <div class="live-toast" id="liveToast">
+        <div class="toast-avatar">🛍️</div>
+        <div class="toast-content">
+            <p class="toast-title"><span id="toastUser">Juliana K.</span> de <span id="toastCity">São Paulo</span></p>
+            <p class="toast-body">Acabou de garantir o Guia + 3 Bônus!</p>
+            <span class="toast-time">há 3 minutos</span>
+        </div>
+    </div>
+
+    <!-- Script Geral de Interatividade -->
+    <script>
+        // FAQ Accordion
+        const faqQuestions = document.querySelectorAll('.faq-question');
+        faqQuestions.forEach(question => {
+            question.addEventListener('click', () => {
+                const item = question.parentElement;
+                const isActive = item.classList.contains('active');
+                
+                document.querySelectorAll('.faq-item').forEach(otherItem => {
+                    otherItem.classList.remove('active');
+                    otherItem.querySelector('.faq-icon').textContent = '+';
+                });
+
+                if (!isActive) {
+                    item.classList.add('active');
+                    question.querySelector('.faq-icon').textContent = '-';
+                }
+            });
+        });
+
+        // Timer Regressivo (15 minutos)
+        const timerElement = document.getElementById('timer');
+        let duration = 15 * 60;
+        const startTimer = () => {
+            setInterval(() => {
+                let minutes = Math.floor(duration / 60);
+                let seconds = duration % 60;
+                minutes = minutes < 10 ? '0' + minutes : minutes;
+                seconds = seconds < 10 ? '0' + seconds : seconds;
+                timerElement.textContent = `${minutes}:${seconds}`;
+                if (--duration < 0) duration = 15 * 60;
+            }, 1000);
+        };
+        startTimer();
+
+        // Barra de progresso de leitura
+        window.addEventListener('scroll', () => {
+            const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const scrolled = (winScroll / height) * 100;
+            document.getElementById('progressBar').style.width = scrolled + '%';
+        });
+
+        // Tema Escuro / Claro (Dark Mode)
+        const themeToggle = document.getElementById('themeToggle');
+        const currentTheme = localStorage.getItem('theme');
+        
+        if (currentTheme === 'dark') {
+            document.body.classList.add('dark-theme');
+        }
+
+        themeToggle.addEventListener('click', () => {
+            document.body.classList.toggle('dark-theme');
+            let theme = 'light';
+            if (document.body.classList.contains('dark-theme')) {
+                theme = 'dark';
+            }
+            localStorage.setItem('theme', theme);
+        });
+
+        // SIMULADOR GLICÊMICO (Interativo)
+        const glycemicCurve = document.getElementById('glycemicCurve');
+        const simulatorInfo = document.getElementById('simulatorInfo');
+        const btnTradicional = document.getElementById('btnTradicional');
+        const btnGuia = document.getElementById('btnGuia');
+
+        const simulate = (type) => {
+            if (type === 'tradicional') {
+                btnTradicional.classList.add('active');
+                btnGuia.classList.remove('active');
+                
+                // Desenha curva com pico alto (cor vermelha/laranja)
+                glycemicCurve.setAttribute('d', 'M 0 160 Q 125 10 250 80 T 500 160');
+                glycemicCurve.setAttribute('stroke', '#E06B43');
+                
+                // Atualiza informações
+                simulatorInfo.innerHTML = `
+                    <h3 class="info-title text-danger">⚠️ Pico Glicêmico Alarmante!</h3>
+                    <p class="info-desc">Composto por: Pão francês refinado, margarina, café com açúcar branco e suco de laranja coado.</p>
+                    <ul class="info-effects">
+                        <li>❌ Sobrecarga rápida e violenta no pâncreas.</li>
+                        <li>❌ Cansaço e fadiga extrema 1 hora após o consumo.</li>
+                        <li>❌ Fome oculta e desejo incontrolável por mais doces.</li>
+                    </ul>
+                `;
+            } else {
+                btnGuia.classList.add('active');
+                btnTradicional.classList.remove('active');
+                
+                // Desenha curva suave e estável (cor verde saudável)
+                glycemicCurve.setAttribute('d', 'M 0 160 Q 125 130 250 140 T 500 160');
+                glycemicCurve.setAttribute('stroke', '#2A5C43');
+                
+                // Atualiza informações
+                simulatorInfo.innerHTML = `
+                    <h3 class="info-title text-success">✅ Curva Glicêmica Estável!</h3>
+                    <p class="info-desc">Composto por: Ovos mexidos na manteiga, torrada integral e café preto sem açúcar (ou adoçante natural).</p>
+                    <ul class="info-effects">
+                        <li>✔️ Absorção lenta e liberação gradual de energia.</li>
+                        <li>✔️ Saciedade prolongada por mais de 3 horas.</li>
+                        <li>✔️ Sem picos de insulina: protege e resguarda seu pâncreas.</li>
+                    </ul>
+                `;
+            }
+        };
+        // Inicializa o simulador
+        simulate('tradicional');
+
+        // QUIZ PERSONALIZADO (Gamificação)
+        let quizAnswers = {};
+        const nextQuestion = (currentStep, answer) => {
+            quizAnswers[`step${currentStep}`] = answer;
+            document.getElementById(`step${currentStep}`).classList.remove('active');
+            document.getElementById(`step${currentStep + 1}`).classList.add('active');
+        };
+
+        const finishQuiz = (answer) => {
+            quizAnswers['step3'] = answer;
+            document.getElementById('step3').classList.remove('active');
+            
+            // Calcula o perfil do usuário
+            let profile = "";
+            let category = "";
+            
+            if (quizAnswers.step1 === 'Doces / Sobremesas') {
+                profile = "Formiguinha Saudável 🍰";
+                category = "Doces e Sobremesas Fit (Zero Açúcar)";
+            } else if (quizAnswers.step1 === 'Café da Manhã / Lanche') {
+                profile = "Prático da Manhã 🍳";
+                category = "Cafés da Manhã e Lanches Rápidos";
+            } else {
+                profile = "Clássico da Família 🍲";
+                category = "Almoços e Jantares Completos";
+            }
+
+            document.getElementById('resultProfileText').innerHTML = `
+                Seu Perfil: <strong>${profile}</strong><br>
+                Identificamos que o seu principal foco deve ser a categoria de <strong>${category}</strong>.
+            `;
+            
+            document.getElementById('quizResult').classList.add('active');
+        };
+
+        // TOAST DE PROVA SOCIAL DINÂMICA
+        const toast = document.getElementById('liveToast');
+        const toastUser = document.getElementById('toastUser');
+        const toastCity = document.getElementById('toastCity');
+
+        const buyers = [
+            { name: "Maria do Carmo S.", city: "Belo Horizonte - MG" },
+            { name: "Carlos Alberto F.", city: "Curitiba - PR" },
+            { name: "Juliana Silva K.", city: "São Paulo - SP" },
+            { name: "Tereza Souza M.", city: "Recife - PE" },
+            { name: "Marcos Vinícius G.", city: "Goiânia - GO" },
+            { name: "Helena Ramos P.", city: "Rio de Janeiro - RJ" }
+        ];
+
+        let buyerIndex = 0;
+        const showToast = () => {
+            const currentBuyer = buyers[buyerIndex];
+            toastUser.textContent = currentBuyer.name;
+            toastCity.textContent = currentBuyer.city;
+            
+            toast.classList.add('show');
+            
+            setTimeout(() => {
+                toast.classList.remove('show');
+            }, 4000); // Fica ativo por 4 segundos
+
+            buyerIndex = (buyerIndex + 1) % buyers.length;
+        };
+
+        // Inicia a prova social após 8 segundos e roda a cada 18 segundos
+        setTimeout(() => {
+            showToast();
+            setInterval(showToast, 18000);
+        }, 8000);
+    </script>
+</body>
+</html>
